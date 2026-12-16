@@ -9,14 +9,14 @@
 
 <meta name="robots" content="index, follow" />
 
-<link rel="canonical" href="https://anlystix.github.io/" />
+<link rel="canonical" href="https://LoloPedia.github.io/" />
 
 <meta name="keywords" content="LoloPedia, interesting facts, knowledge, stories, discoveries, educational videos, entertainment" />
 
 <meta property="og:title" content="LoloPedia | Discover Something New" />
 <meta property="og:description" content="Interesting facts, stories, knowledge and discoveries for curious minds." />
 <meta property="og:type" content="website" />
-<meta property="og:url" content="https://anlystix.github.io/" />
+<meta property="og:url" content="https://LoloPedia.github.io/" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -90,7 +90,7 @@ main,header,footer{position:relative;z-index:1}
     transition:.35s ease;
 }
 
-.logo:hover .logo-img{
+.logo-fallback{font-size:21px;font-weight:800;letter-spacing:1px;color:#fff}.logo:hover .logo-img{
     transform:scale(1.03);
 }
 
@@ -225,8 +225,8 @@ nav a:hover{
 .author-info h5{font-size:15px;font-weight:700}
 .author-info span{font-size:13px;color:var(--dim)}
 .stars{color:#FFD700;margin-bottom:10px;font-size:13px}
-.contact-grid{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;margin-top:60px;align-items:start}
-.contact-form{padding:22px;border-radius:24px;background:var(--glass);border:1px solid var(--glass-border)}
+.contact-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:24px;align-items:start}
+.contact-form{padding:22px;max-width:680px;margin:26px auto 0;border-radius:24px;background:var(--glass);border:1px solid var(--glass-border)}
 .form-row{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-bottom:12px}
 .form-group{margin-bottom:16px}
 .form-group label{display:block;font-size:13px;color:var(--muted);margin-bottom:8px;font-weight:500}
@@ -241,7 +241,7 @@ nav a:hover{
 .contact-card p{font-size:15px;font-weight:600}
 .whatsapp-btn{margin-top:8px;display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;border-radius:14px;background:linear-gradient(135deg,#25D366,#128C7E);font-weight:600;color:#fff;transition:all .3s}
 .whatsapp-btn:hover{transform:translateY(-3px);box-shadow:0 15px 30px -10px rgba(37,211,102,.5)}
-@media (max-width:860px){.contact-grid{grid-template-columns:1fr;gap:22px;margin-top:28px}.contact-form{padding:18px;border-radius:18px}.form-row{grid-template-columns:1fr;gap:0}.form-group input,.form-group textarea{font-size:16px;padding:14px}.contact-card{padding:16px}}
+@media (max-width:860px){.contact-grid{grid-template-columns:1fr;gap:14px;margin-top:18px}.contact-form{padding:16px;border-radius:16px;width:100%}.form-row{grid-template-columns:1fr;gap:0}.form-group input,.form-group textarea{font-size:16px;padding:13px}.form-group textarea{min-height:105px}}
 .footer{padding:80px 0 30px;border-top:1px solid var(--line);background:rgba(0,0,0,.2);margin-top:60px}
 .footer-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr;gap:40px;margin-bottom:50px}
 .footer-brand p{color:var(--muted);font-size:14px;margin-top:16px;max-width:340px}
@@ -6556,15 +6556,11 @@ transform:translateY(0);
 
 <header class="header" id="header">
   <div class="container nav">
-   <a href="#home" class="logo">
-    <img src="logo.png" alt="" class="logo-img">
-</a>
+   <a href="#home" class="logo" aria-label="LoloPedia Home"><img src="./logo.png" alt="LoloPedia" class="logo-img" onerror="this.style.display='none';this.insertAdjacentHTML('afterend','<span class=&quot;logo-fallback&quot;>LoloPedia</span>')"></a>
     <nav class="nav-links" id="navLinks">
       <a href="#home">Home</a>
       <a href="#about">About</a>
       <a href="#services">Topics</a>
-      <a href="#portfolio">Portfolio</a>
-      <a href="#industries">Industries</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="header-actions">
@@ -6687,15 +6683,12 @@ transform:translateY(0);
 
             <h1 class="anx-animated-title">
     <span id="topTyped">
-        Interesting Facts &<br>
-        Business Intelligence<br>
-        Solutions
+        Interesting Facts,<br> Amazing Stories &<br> New Discoveries
     </span>
 </h1>
 
             <p>
-                Transform your data into clear,
-                actionable business insights.
+                Welcome to LoloPedia — explore fascinating facts, useful knowledge and stories that spark curiosity.
             </p>
 
             <a href="#services" class="anx-top-slider-btn">
@@ -6723,15 +6716,13 @@ transform:translateY(0);
             <h2 class="anx-about-title">
                 Curiosity Starts Here
                 <br>
-                Into <span>Something New</span>
+                Discover <span>Something New</span>
                 <br>
                 Every Day
             </h2>
 
             <p class="anx-about-description">
-                LoloPedia helps businesses transform scattered data
-                into reliable insights, automated reporting, and
-                decision-ready dashboards that drive measurable growth.
+                LoloPedia is your space to learn, explore and enjoy. We turn curious questions into simple, engaging videos about the world, science, history, technology and everyday life.
             </p>
 
 
@@ -6748,8 +6739,7 @@ transform:translateY(0);
                         <small>01</small>
                         <h3>Interesting Facts</h3>
                         <p>
-                            Turn raw data into meaningful trends,
-                            KPIs and actionable insights.
+                            Discover surprising facts and little-known details about everyday things.
                         </p>
                     </div>
                 </div>
@@ -6764,8 +6754,7 @@ transform:translateY(0);
                         <small>02</small>
                         <h3>Amazing Discoveries</h3>
                         <p>
-                            Build interactive Power BI dashboards
-                            for faster business decisions.
+                            Explore remarkable discoveries, inventions and unexplained wonders.
                         </p>
                     </div>
                 </div>
@@ -6780,8 +6769,7 @@ transform:translateY(0);
                         <small>03</small>
                         <h3>Stories & Knowledge</h3>
                         <p>
-                            Automate repetitive reporting workflows
-                            and reduce manual effort.
+                            Enjoy fascinating stories, history and knowledge explained in a simple way.
                         </p>
                     </div>
                 </div>
@@ -6819,8 +6807,7 @@ transform:translateY(0);
 
         <h3>Interesting Facts</h3>
         <p>
-            Deep statistical analysis that surfaces patterns and opportunities
-            hidden in your business data.
+            Discover surprising facts and little-known details about everyday things.
         </p>
     </div>
 
@@ -6833,10 +6820,9 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Power BI Dashboards</h3>
+        <h3>Amazing Discoveries</h3>
         <p>
-            Interactive, beautifully designed dashboards your leadership team
-            will actually use every day.
+            Explore remarkable discoveries, inventions and wonders from around the world.
         </p>
     </div>
 
@@ -6857,10 +6843,9 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Reporting</h3>
+        <h3>Stories & History</h3>
         <p>
-            Boardroom-ready Excel reports with elegant formatting,
-            dynamic charts and pivot analytics.
+            Enjoy fascinating stories and moments from history, explained simply.
         </p>
     </div>
 
@@ -6873,10 +6858,9 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Automation</h3>
+        <h3>Science & Technology</h3>
         <p>
-            VBA, Power Query and macros that turn hours of manual work
-            into one-click workflows.
+            Understand science and technology through clear, engaging videos.
         </p>
     </div>
 
@@ -6889,10 +6873,9 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>SQL Data Analysis</h3>
+        <h3>Mysteries & Questions</h3>
         <p>
-            Production-grade SQL queries, optimization and modeling
-            for large transactional datasets.
+            Explore curious questions, mysteries and the stories behind them.
         </p>
     </div>
 
@@ -6905,10 +6888,9 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Business Intelligence</h3>
+        <h3>Knowledge & Learning</h3>
         <p>
-            End-to-end BI strategy, data warehousing and KPI architecture
-            aligned with your goals.
+            Learn useful knowledge and fresh perspectives about the world around you.
         </p>
     </div>
 <!-- DATA ANALYTICS -->
@@ -6935,7 +6917,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Power BI Dashboards</h3>
+        <h3>Amazing Discoveries</h3>
         <p>
             Interactive, beautifully designed dashboards your leadership team
             will actually use every day.
@@ -6959,7 +6941,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Reporting</h3>
+        <h3>Stories & History</h3>
         <p>
             Boardroom-ready Excel reports with elegant formatting,
             dynamic charts and pivot analytics.
@@ -6975,7 +6957,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Automation</h3>
+        <h3>Science & Technology</h3>
         <p>
             VBA, Power Query and macros that turn hours of manual work
             into one-click workflows.
@@ -6991,7 +6973,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>SQL Data Analysis</h3>
+        <h3>Mysteries & Questions</h3>
         <p>
             Production-grade SQL queries, optimization and modeling
             for large transactional datasets.
@@ -7007,7 +6989,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Business Intelligence</h3>
+        <h3>Knowledge & Learning</h3>
         <p>
             End-to-end BI strategy, data warehousing and KPI architecture
             aligned with your goals.
@@ -7037,7 +7019,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Power BI Dashboards</h3>
+        <h3>Amazing Discoveries</h3>
         <p>
             Interactive, beautifully designed dashboards your leadership team
             will actually use every day.
@@ -7061,7 +7043,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Reporting</h3>
+        <h3>Stories & History</h3>
         <p>
             Boardroom-ready Excel reports with elegant formatting,
             dynamic charts and pivot analytics.
@@ -7077,7 +7059,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Automation</h3>
+        <h3>Science & Technology</h3>
         <p>
             VBA, Power Query and macros that turn hours of manual work
             into one-click workflows.
@@ -7093,7 +7075,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>SQL Data Analysis</h3>
+        <h3>Mysteries & Questions</h3>
         <p>
             Production-grade SQL queries, optimization and modeling
             for large transactional datasets.
@@ -7109,7 +7091,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Business Intelligence</h3>
+        <h3>Knowledge & Learning</h3>
         <p>
             End-to-end BI strategy, data warehousing and KPI architecture
             aligned with your goals.
@@ -7139,7 +7121,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Power BI Dashboards</h3>
+        <h3>Amazing Discoveries</h3>
         <p>
             Interactive, beautifully designed dashboards your leadership team
             will actually use every day.
@@ -7163,7 +7145,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Reporting</h3>
+        <h3>Stories & History</h3>
         <p>
             Boardroom-ready Excel reports with elegant formatting,
             dynamic charts and pivot analytics.
@@ -7179,7 +7161,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Automation</h3>
+        <h3>Science & Technology</h3>
         <p>
             VBA, Power Query and macros that turn hours of manual work
             into one-click workflows.
@@ -7195,7 +7177,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>SQL Data Analysis</h3>
+        <h3>Mysteries & Questions</h3>
         <p>
             Production-grade SQL queries, optimization and modeling
             for large transactional datasets.
@@ -7211,7 +7193,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Business Intelligence</h3>
+        <h3>Knowledge & Learning</h3>
         <p>
             End-to-end BI strategy, data warehousing and KPI architecture
             aligned with your goals.
@@ -7241,7 +7223,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Power BI Dashboards</h3>
+        <h3>Amazing Discoveries</h3>
         <p>
             Interactive, beautifully designed dashboards your leadership team
             will actually use every day.
@@ -7265,7 +7247,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Reporting</h3>
+        <h3>Stories & History</h3>
         <p>
             Boardroom-ready Excel reports with elegant formatting,
             dynamic charts and pivot analytics.
@@ -7281,7 +7263,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Automation</h3>
+        <h3>Science & Technology</h3>
         <p>
             VBA, Power Query and macros that turn hours of manual work
             into one-click workflows.
@@ -7297,7 +7279,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>SQL Data Analysis</h3>
+        <h3>Mysteries & Questions</h3>
         <p>
             Production-grade SQL queries, optimization and modeling
             for large transactional datasets.
@@ -7313,7 +7295,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Business Intelligence</h3>
+        <h3>Knowledge & Learning</h3>
         <p>
             End-to-end BI strategy, data warehousing and KPI architecture
             aligned with your goals.
@@ -7343,7 +7325,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Power BI Dashboards</h3>
+        <h3>Amazing Discoveries</h3>
         <p>
             Interactive, beautifully designed dashboards your leadership team
             will actually use every day.
@@ -7367,7 +7349,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Reporting</h3>
+        <h3>Stories & History</h3>
         <p>
             Boardroom-ready Excel reports with elegant formatting,
             dynamic charts and pivot analytics.
@@ -7383,7 +7365,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Excel Automation</h3>
+        <h3>Science & Technology</h3>
         <p>
             VBA, Power Query and macros that turn hours of manual work
             into one-click workflows.
@@ -7399,7 +7381,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>SQL Data Analysis</h3>
+        <h3>Mysteries & Questions</h3>
         <p>
             Production-grade SQL queries, optimization and modeling
             for large transactional datasets.
@@ -7415,7 +7397,7 @@ transform:translateY(0);
             </div>
         </div>
 
-        <h3>Business Intelligence</h3>
+        <h3>Knowledge & Learning</h3>
         <p>
             End-to-end BI strategy, data warehousing and KPI architecture
             aligned with your goals.
@@ -7549,17 +7531,17 @@ transform:translateY(0);
   <div class="container">
     <div class="text-center reveal">
       <div class="section-tag">Contact Us</div>
-      <h2 class="section-title">Let's Connect <span class="gradient-text">With LoloPedia</span></h2>
-      <p class="section-subtitle">Have a question, suggestion or collaboration idea? Send us a message.</p>
+      <h2 class="section-title">Contact <span class="gradient-text">LoloPedia</span></h2>
+      <p class="section-subtitle">Have a question or idea? Send us a message.</p>
     </div>
-    <div class="contact-grid">
-      <form class="contact-form reveal" action="https://formsubmit.co/anlystix@gmail.com" method="POST">
+    <div class="contact-grid contact-grid-simple">
+      <form class="contact-form reveal" action="https://formsubmit.co/LoloPedia@gmail.com" method="POST">
         <div class="form-row">
           <div class="form-group"><label>Full Name</label><input type="text" name="name" required placeholder="Enter your name"/></div>
           <div class="form-group"><label>Email Address</label><input type="email" name="email" required placeholder="you@gmail.com"/></div>
         </div>
-        <div class="form-group"><label>Phone Number</label><input type="tel" name="phone" placeholder="+91 9999999999"/></div>
-        <div class="form-group"><label>Your Message</label><textarea name="message" required placeholder="Write your message here."></textarea></div>
+        
+        <div class="form-group"><label>Your Message</label><textarea name="message" required placeholder="Write your message..."></textarea></div>
         <input type="hidden" name="_captcha" value="false">
 <input type="hidden" name="_subject" value="New LoloPedia Website Inquiry">
 <input type="hidden" name="_template" value="table">
@@ -7567,48 +7549,16 @@ transform:translateY(0);
     Send Message
 </button>
       </form>
-      <div class="contact-info reveal">
-        <div class="contact-card"><div class="contact-card-icon"><i class="fa-solid fa-envelope"></i></div><div><h5>Email Us</h5><p>anlystix@gmail.com</p></div></div>
-        <div class="contact-card"><div class="contact-card-icon"><i class="fa-solid fa-phone"></i></div><div><h5>Call Us</h5><p>+91 9373220070</p></div></div>
-        <div class="contact-card"><div class="contact-card-icon"><i class="fa-solid fa-location-dot"></i></div><div><h5>Visit Us</h5><p>Global · Remote First</p></div></div>
-        <a href="https://wa.me/91 9373220070" class="whatsapp-btn" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp" style="font-size:22px"></i> Chat on WhatsApp</a>
-      </div>
+      
     </div>
   </div>
 </section>
 
 </main>
 
-<footer class="footer">
-  <div class="container">
-    <div class="footer-grid">
-      <div class="footer-brand">
-        <a href="#home" class="logo"><div class="logo-mark"><i class="fa-solid fa-chart-line"></i></div>LoloPedia</a>
-        <p>Interesting facts, stories and discoveries for curious minds. Discover something new with LoloPedia.</p>
-        <div class="socials">
-          <a href="https://www.instagram.com/anlystix/?utm_source=ig_web_button_share_sheet"
-   target="_blank"
-   rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
-          <a href="https://x.com/LoloPedia"
-   target="_blank"
-   rel="noopener noreferrer" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
-          <a href="https://www.facebook.com/share/19Mh84Xypq/"
-   target="_blank"
-   rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
-          <a href="https://www.instagram.com/anlystix/?utm_source=ig_web_button_share_sheet"
-   target="_blank"
-   rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
-        </div>
-      </div>
-      <div class="footer-col"><h5>Company</h5><ul><li><a href="#about">About</a></li><li><a href="#services">Topics</a></li><li><a href="#portfolio">Portfolio</a></li><li><a href="#contact">Contact</a></li></ul></div>
-      <div class="footer-col"><h5>Services</h5><ul><li><a href="#services">Interesting Facts</a></li><li><a href="#services">Stories & History</a></li><li><a href="#services">Science & Technology</a></li><li><a href="#services">Knowledge & Learning</a></li></ul></div>
-      <div class="footer-col"><h5>Get In Touch</h5><ul class="footer-contact"><li><i class="fa-solid fa-envelope"></i> anlystix@gmail.com</li><li><i class="fa-solid fa-phone"></i> +91 9373220070</li><li><i class="fa-solid fa-location-dot"></i> Global · Remote First</li></ul></div>
-    </div>
-    <div class="copyright">&copy; <span id="year"></span> LoloPedia. All Rights Reserved. RR Developers </div>
-  </div>
-</footer>
+<footer class="footer"><div class="container"><div class="footer-grid"><div class="footer-brand"><a href="#home" class="logo"><span class="logo-fallback">LoloPedia</span></a><p>Interesting facts, stories and discoveries for curious minds.</p></div><div class="footer-col"><h5>Explore</h5><ul><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#services">Topics</a></li><li><a href="#why">Video Process</a></li><li><a href="#contact">Contact</a></li></ul></div><div class="footer-col"><h5>LoloPedia</h5><ul><li>Facts</li><li>Stories</li><li>Discoveries</li><li>Learning</li></ul></div></div><div class="copyright">&copy; <span id="year"></span> LoloPedia. All Rights Reserved.</div></div></footer>
 
-<a href="https://wa.me/919373220070" class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+
 
 <!-- =========================================================
      AX ASSISTANT
@@ -7647,7 +7597,7 @@ transform:translateY(0);
 
                 <div class="ax-message-avatar">
     <img
-        src="https://anlystix.github.io/ai.png.jpeg"
+        src="https://LoloPedia.github.io/ai.png.jpeg"
         alt="AX AI"
     >
 </div>
@@ -7698,7 +7648,7 @@ transform:translateY(0);
 
                 <div class="ax-message-avatar">
                     <img
-        src="https://anlystix.github.io/ai.png.jpeg"
+        src="https://LoloPedia.github.io/ai.png.jpeg"
         alt="AX AI"
                       >
                 </div>
@@ -7783,7 +7733,7 @@ transform:translateY(0);
 
     <div class="ax-typing-avatar">
         <img
-            src="https://anlystix.github.io/ai.png.jpeg"
+            src="https://LoloPedia.github.io/ai.png.jpeg"
             alt="AX AI"
         >
     </div>
@@ -7848,10 +7798,10 @@ navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{
 }));
 
 const topHeadlines = [
-   'Interesting Facts &<br>Business Intelligence Solutions',
+   'Interesting Facts &<br>Knowledge & Learning Solutions',
     'Professional Power BI<br>Dashboards',
-    'Excel Automation &<br>Reporting Solutions',
-    'Business Intelligence<br>For Better Every Day'
+    'Science & Technology &<br>Reporting Solutions',
+    'Knowledge & Learning<br>For Better Every Day'
 ];
 
 const topTyped = document.getElementById('topTyped');
@@ -8220,7 +8170,7 @@ async function askAXAI(message){
         <div class="ax-message-avatar">
 
             <img
-                src="https://anlystix.github.io/ai.png.jpeg"
+                src="https://LoloPedia.github.io/ai.png.jpeg"
                 alt="AX AI"
             >
 
@@ -8508,7 +8458,7 @@ if(
 
     return {
         text:
-            "Bilkul! 😊 LoloPedia provides Interesting Facts, Power BI dashboards, Excel dashboards, Excel automation, SQL & Business Intelligence solutions, and data cleaning services.",
+            "Bilkul! 😊 LoloPedia provides Interesting Facts, Power BI dashboards, Excel dashboards, Excel automation, SQL & Knowledge & Learning solutions, and data cleaning services.",
         actions: [
             ["Data Analysis", "data analysis", "smart"],
             ["Dashboards", "dashboards", "smart"],
@@ -8524,30 +8474,30 @@ if(
 --------------------------------------------- */
 
 if(
-    text === "anlystix kya hai" ||
-    text === "anlystix kya company hai" ||
-    text === "anlystix ke baare mein batao" ||
-    text === "anlystix kya karti hai" ||
-    text === "anlystix ka kya kaam hai" ||
-    text === "anlystix kis field mein hai" ||
-    text === "anlystix kis field ki company hai" ||
+    text === "LoloPedia kya hai" ||
+    text === "LoloPedia kya company hai" ||
+    text === "LoloPedia ke baare mein batao" ||
+    text === "LoloPedia kya karti hai" ||
+    text === "LoloPedia ka kya kaam hai" ||
+    text === "LoloPedia kis field mein hai" ||
+    text === "LoloPedia kis field ki company hai" ||
     text === "aapki company kya karti hai" ||
     text === "tumhari company kya karti hai" ||
     text === "company ke baare mein batao" ||
     text === "ye company kya karti hai" ||
-    text === "what is anlystix" ||
-    text === "what is anlystix about" ||
-    text === "what does anlystix do" ||
-    text === "what kind of company is anlystix" ||
-    text === "tell me about anlystix" ||
+    text === "what is LoloPedia" ||
+    text === "what is LoloPedia about" ||
+    text === "what does LoloPedia do" ||
+    text === "what kind of company is LoloPedia" ||
+    text === "tell me about LoloPedia" ||
     text === "tell me about your company" ||
     text === "what does your company do" ||
-    text === "what does anlystix offer"
+    text === "what does LoloPedia offer"
 ){
 
     return {
         text:
-            "LoloPedia ek data-focused company hai jo businesses ko unke data ko samajhne aur better decisions lene mein help karti hai. 📊 Hum Interesting Facts, Data Cleaning, Business Intelligence, Dashboards aur Automation jaise solutions provide karte hain. Hamara goal simple hai — data ko meaningful insights mein badalna, taaki businesses smarter aur faster decisions le sakein. 🚀",
+            "LoloPedia ek data-focused company hai jo businesses ko unke data ko samajhne aur better decisions lene mein help karti hai. 📊 Hum Interesting Facts, Data Cleaning, Knowledge & Learning, Dashboards aur Automation jaise solutions provide karte hain. Hamara goal simple hai — data ko meaningful insights mein badalna, taaki businesses smarter aur faster decisions le sakein. 🚀",
         actions: [
             ["Topics", "services", "smart"],
             ["Our Portfolio", "portfolio", "smart"],
@@ -8563,31 +8513,31 @@ if(
 --------------------------------------------- */
 
 if(
-    text === "anlystix ka founder kaun hai" ||
-  text === "anlystix ka founder kon hai" ||
+    text === "LoloPedia ka founder kaun hai" ||
+  text === "LoloPedia ka founder kon hai" ||
   text === "Iska founder kon hai" ||
   text === "founder kon h" ||
-    text === "anlystix ke founder kaun hain" ||
-    text === "anlystix ko kisne start kiya" ||
-    text === "anlystix kisne banaya" ||
-    text === "anlystix ka owner kaun hai" ||
-    text === "anlystix ke founder ke baare mein batao" ||
+    text === "LoloPedia ke founder kaun hain" ||
+    text === "LoloPedia ko kisne start kiya" ||
+    text === "LoloPedia kisne banaya" ||
+    text === "LoloPedia ka owner kaun hai" ||
+    text === "LoloPedia ke founder ke baare mein batao" ||
     text === "founder kaun hai" ||
     text === "founder ka name kya hai" ||
     text === "company ka founder kaun hai" ||
-    text === "who is the founder of anlystix" ||
-    text === "who founded anlystix" ||
-    text === "who started anlystix" ||
-    text === "who is the owner of anlystix" ||
+    text === "who is the founder of LoloPedia" ||
+    text === "who founded LoloPedia" ||
+    text === "who started LoloPedia" ||
+    text === "who is the owner of LoloPedia" ||
     text === "tell me about the founder" ||
-    text === "tell me about anlystix founder"
+    text === "tell me about LoloPedia founder"
 ){
 
     return {
         text:
             "LoloPedia ke founder <strong>Mr. Riyaz Ali</strong> hain. 👋 Unhone LoloPedia ko ek simple vision ke saath shuru kiya — businesses ko unke data ko better samajhne, useful insights nikalne aur smarter decisions lene mein help karna. 📊 Technology aur data ke saath unka focus aise solutions banane par hai jo businesses ke liye practical, simple aur genuinely useful hon. 🚀",
         actions: [
-            ["About LoloPedia", "about anlystix", "smart"],
+            ["About LoloPedia", "about LoloPedia", "smart"],
             ["Topics", "services", "smart"],
             ["Contact Us", "contact", "smart"]
         ]
@@ -8711,7 +8661,7 @@ if(
             "Bilkul! 😊 LoloPedia ki team se contact karna kaafi simple hai. Agar aapko kisi service ke baare mein jaanna hai, project discuss karna hai ya koi enquiry karni hai, toh neeche diye gaye options mein se WhatsApp, Email ya Contact ke through humse connect kar sakte hain. 🤝",
         actions: [
             ["WhatsApp Us", "https://wa.me/919373220070", "whatsapp"],
-            ["Email Us", "anlystix@gmail.com", "email"],
+            ["Email Us", "LoloPedia@gmail.com", "email"],
             ["Contact Us", "contact", "smart"]
         ]
     };
@@ -8774,7 +8724,7 @@ if(
 
         return {
             text:
-                "LoloPedia provides Interesting Facts, Power BI dashboards, Excel dashboards, Excel automation, SQL & Business Intelligence solutions, and data cleaning services.",
+                "LoloPedia provides Interesting Facts, Power BI dashboards, Excel dashboards, Excel automation, SQL & Knowledge & Learning solutions, and data cleaning services.",
             actions: [
                 ["View Services", "services", "smart"],
                 ["Get Started", "contact", "smart"]
@@ -8882,7 +8832,7 @@ if(
 
         return {
             text:
-                "We provide SQL and Business Intelligence solutions for business data, reporting and analysis.",
+                "We provide SQL and Knowledge & Learning solutions for business data, reporting and analysis.",
             actions: [
                 ["View Services", "#services", "link"],
                 ["Contact Us", "#contact", "link"]
@@ -8971,7 +8921,7 @@ if(
     if(
         text.includes("about") ||
         text.includes("company") ||
-        text.includes("anlystix")
+        text.includes("LoloPedia")
     ){
 
         return {
@@ -9001,10 +8951,10 @@ if(
 
         return {
     text:
-        "Ready to discuss your project? You can contact LoloPedia for Interesting Facts, Power BI dashboards, Excel automation, SQL, Business Intelligence, or data cleaning requirements. Our team is ready to understand your requirement and suggest the right solution.",
+        "Ready to discuss your project? You can contact LoloPedia for Interesting Facts, Power BI dashboards, Excel automation, SQL, Knowledge & Learning, or data cleaning requirements. Our team is ready to understand your requirement and suggest the right solution.",
     actions: [
         ["WhatsApp Us", "https://wa.me/919373220070", "whatsapp"],
-        ["Email Us", "anlystix@gmail.com", "email"],
+        ["Email Us", "LoloPedia@gmail.com", "email"],
         ["Contact Us", "contact", "smart"]
     ]
 };
@@ -10240,7 +10190,7 @@ document.addEventListener("DOMContentLoaded", () => {
         {
             name: "Home",
             selector: "#home",
-            keywords: "home anlystix analytics data business growth"
+            keywords: "home LoloPedia analytics data business growth"
         },
 
         {
